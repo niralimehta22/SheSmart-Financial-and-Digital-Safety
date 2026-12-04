@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SheSmart helps young women build financial confidence and stay safe online.">
+<title>SheSmart | Financial & Digital Safety</title>
+<style>
+:root{--ink:#20213b;--muted:#66677d;--pink:#ed5b91;--purple:#7658d6;--soft:#fff3f8;--line:#eee8f2;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+header{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
+.nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-size:1.45rem;font-weight:900;letter-spacing:-.7px;color:var(--purple)}.logo span{color:var(--pink)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{font-size:.92rem;text-decoration:none;color:var(--ink);font-weight:650}
+.hero{background:linear-gradient(120deg,#fff1f7,#f3f0ff 70%,#fff);padding:78px 22px 70px}
+.wrap{max-width:1120px;margin:auto}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+.eyebrow{color:var(--pink);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:.78rem}
+h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.05;letter-spacing:-2px;margin:12px 0 20px}
+h1 em{font-style:normal;color:var(--purple)}.lead{font-size:1.12rem;color:var(--muted);max-width:620px}
+.btn{display:inline-block;background:var(--purple);color:#fff;text-decoration:none;border:0;border-radius:999px;padding:13px 22px;font-weight:800;cursor:pointer;margin:10px 8px 0 0}
+.btn.alt{background:#fff;color:var(--purple);border:1px solid #ddd4fa}
+.hero-card{background:white;border:1px solid #eee5f4;border-radius:28px;padding:28px;box-shadow:0 18px 50px #48347d16}
+.hero-card .big{font-size:3rem}.hero-card h3{margin:8px 0}.hero-card p{color:var(--muted);margin:0}
+section{padding:66px 22px}.section-head{text-align:center;max-width:700px;margin:0 auto 34px}.section-head h2{font-size:2.15rem;line-height:1.2;margin:8px 0}.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:20px;padding:24px;background:#fff}.card .emoji{font-size:1.9rem}.card h3{margin:10px 0 6px}.card p{color:var(--muted);margin:0}
+.tint{background:#fcf9ff}.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}.panel h3{margin-top:0}
+ul.clean{padding-left:20px;color:var(--muted)}li{margin:7px 0}
+label{display:block;font-weight:700;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #ddd6e8;border-radius:12px;font:inherit;background:#fff}
+.result{background:var(--soft);padding:14px;border-radius:12px;margin-top:14px;font-weight:700}
+.question{padding:14px 0;border-bottom:1px solid var(--line)}.question p{font-weight:750;margin:0 0 8px}.question label{display:inline-flex;align-items:center;gap:7px;margin:5px 14px 5px 0;font-weight:500}.question input{width:auto}
+.chatbox{border:1px solid var(--line);border-radius:18px;overflow:hidden}.chatlog{height:250px;overflow:auto;padding:16px;background:#fcfaff}.bubble{max-width:90%;padding:10px 13px;border-radius:14px;margin:8px 0;background:#eee9ff}.bubble.user{background:#ffe8f1;margin-left:auto}.chat-controls{display:flex;padding:12px;gap:8px}.chat-controls input{flex:1;min-width:0}.chat-controls button{margin:0}
+.notice{font-size:.88rem;color:#777;background:#fff8e8;padding:12px;border-radius:12px;margin-top:14px}
+footer{background:#24233d;color:#fff;padding:30px 22px;text-align:center}footer p{color:#d7d4e8;margin:5px}
+@media(max-width:760px){.hero-grid,.two{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{padding-top:52px}section{padding:50px 18px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">She<span>Smart</span> ✦</div><nav>
+<a href="#about">About</a><a href="#safety">Safety Tips</a><a href="#assistant">Assistant</a><a href="#quiz">Quiz</a><a href="#savings">Savings Planner</a>
+</nav></div></header>
+<main>
+<div class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">Learn • Protect • Grow</div><h1>Smart money.<br><em>Safer digital life.</em></h1>
+<p class="lead">SheSmart is a learning platform designed to help young women understand money, make informed financial decisions and stay alert in the digital world.</p>
+<a class="btn" href="#safety">Explore safety tips</a><a class="btn alt" href="#quiz">Take the quiz</a></div>
+<div class="hero-card"><div class="big">💜</div><h3>Your confidence starts here</h3><p>Build financial awareness, recognise online risks and take small steps towards a safer, more independent future.</p><hr style="border:0;border-top:1px solid #eee;margin:20px 0"><strong>Designed for students & young women</strong></div>
+</div></div>
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">About SheSmart</div><h2>Knowledge that builds confidence</h2><p>Our goal is to make essential financial and digital-safety knowledge easy to understand and practical to use.</p></div>
+<div class="cards">
+<div class="card"><div class="emoji">💳</div><h3>Financial literacy</h3><p>Understand budgeting, saving, digital payments and responsible money habits.</p></div>
+<div class="card"><div class="emoji">🛡️</div><h3>Digital protection</h3><p>Learn to identify suspicious links, payment scams and unsafe online requests.</p></div>
+<div class="card"><div class="emoji">🌱</div><h3>Empowerment</h3><p>Make informed choices and grow confidence in everyday financial decisions.</p></div>
+</div></div></section>
+<section class="tint" id="safety"><div class="wrap"><div class="section-head"><div class="eyebrow">Stay protected</div><h2>Everyday UPI & online safety</h2><p>Simple habits can help reduce the risk of digital payment fraud.</p></div>
+<div class="cards">
+<div class="card"><div class="emoji">🔐</div><h3>Never share your PIN</h3><p>Never disclose your UPI PIN, OTP, password or card details—even with someone claiming to be support staff.</p></div>
+<div class="card"><div class="emoji">🔗</div><h3>Check before you click</h3><p>Avoid unknown links and verify the website or sender before entering personal information.</p></div>
+<div class="card"><div class="emoji">📲</div><h3>Remember: receiving money</h3><p>You do not need to enter your UPI PIN to receive money. Approve only payments you understand.</p></div>
+<div class="card"><div class="emoji">👀</div><h3>Verify payment requests</h3><p>Check the recipient name and amount carefully before approving a transaction.</p></div>
+<div class="card"><div class="emoji">🚨</div><h3>Act quickly if scammed</h3><p>Contact your bank immediately and report cyber financial fraud through India's official helpline 1930.</p></div>
+<div class="card"><div class="emoji">📚</div><h3>Use trusted information</h3><p>Learn from official bank, RBI and government cyber-safety resources.</p></div>
+</div></div></section>
+<section id="assistant"><div class="wrap"><div class="section-head"><div class="eyebrow">Learning assistant demo</div><h2>Ask SheSmart</h2><p>Try these sample questions about financial and digital safety.</p></div>
+<div class="panel" style="max-width:760px;margin:auto"><div class="chatbox"><div class="chatlog" id="chatlog"><div class="bubble">Hi! I'm the SheSmart learning assistant demo. Ask me about UPI safety, OTPs, budgeting or online scams.</div></div><div class="chat-controls"><input id="chatInput" placeholder="Type your question..." aria-label="Ask SheSmart"><button class="btn" onclick="sendChat()">Send</button></div></div>
+<div class="notice">This is an educational demo with sample responses, not a live AI service. Do not enter personal, banking or account information.</div></div></div></section>
+<section class="tint" id="quiz"><div class="wrap"><div class="section-head"><div class="eyebrow">Check your knowledge</div><h2>Financial safety mini quiz</h2><p>Choose one answer for each question and check your score.</p></div>
+<div class="panel" style="max-width:760px;margin:auto" id="quizPanel">
+<div class="question"><p>1. Should you share your UPI PIN with anyone?</p><label><input type="radio" name="q1" value="0"> Yes</label><label><input type="radio" name="q1" value="1"> No</label></div>
+<div class="question"><p>2. Do you need a UPI PIN to receive money?</p><label><input type="radio" name="q2" value="0"> Yes</label><label><input type="radio" name="q2" value="1"> No</label></div>
+<div class="question"><p>3. What should you do with an unknown payment link?</p><label><input type="radio" name="q3" value="1"> Verify it; don't click if suspicious</label><label><input type="radio" name="q3" value="0"> Open it immediately</label></div>
+<div class="question"><p>4. What is a good first step for saving money?</p><label><input type="radio" name="q4" value="1"> Make a simple budget</label><label><input type="radio" name="q4" value="0"> Spend without tracking</label></div>
+<button class="btn" onclick="checkQuiz()">Submit answers</button><div id="quizResult" class="result" hidden></div></div></div></section>
+<section id="savings"><div class="wrap"><div class="section-head"><div class="eyebrow">Plan ahead</div><h2>Simple monthly savings planner</h2><p>Enter sample amounts to estimate how much you could save.</p></div>
+<div class="panel" style="max-width:600px;margin:auto"><label for="income">Monthly income / allowance (₹)</label><input type="number" id="income" min="0" placeholder="e.g. 8000"><label for="expenses">Monthly expenses (₹)</label><input type="number" id="expenses" min="0" placeholder="e.g. 6000"><button class="btn" onclick="calculateSavings()">Calculate</button><div id="savingResult" class="result" hidden></div><div class="notice">This planner is for basic learning only. It does not provide investment or financial advice.</div></div></div></section>
+<section><div class="wrap two"><div><div class="eyebrow">Our impact</div><h2>Learning for a more informed future</h2><p style="color:var(--muted)">SheSmart supports awareness and education connected with the United Nations Sustainable Development Goals.</p><p><strong>SDG 4 – Quality Education</strong><br>Promoting accessible financial and digital-safety learning.</p><p><strong>SDG 5 – Gender Equality</strong><br>Supporting young women's knowledge and confidence to make informed choices.</p></div><div class="panel"><h3>Important help in India</h3><p>If you experience financial cyber fraud, contact your bank immediately and call <strong>1930</strong>. You can also report it through the official National Cyber Crime Reporting Portal.</p><p><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">Official cybercrime reporting portal ↗</a></p><p><a href="https://www.rbi.org.in/" target="_blank" rel="noopener">Reserve Bank of India ↗</a></p></div></div></section>
+</main>
+<footer><div class="logo" style="color:white">She<span>Smart</span> ✦</div><p>Learn • Protect • Grow</p><p>Educational project prototype | AICW</p><p style="font-size:.8rem">Content is for awareness and education. Verify urgent financial matters with your bank or official authorities.</p></footer>
+<script>
+function sendChat(){const input=document.getElementById('chatInput'),q=input.value.trim();if(!q)return;const log=document.getElementById('chatlog');const u=document.createElement('div');u.className='bubble user';u.textContent=q;log.appendChild(u);let s=q.toLowerCase(),a="I can help with basic financial awareness. For personal banking issues, contact your bank through its official app or website.";if(/upi|pin|payment/.test(s))a="Never share your UPI PIN or OTP. You do not need a UPI PIN to receive money. Check the receiver name and amount before approving a payment.";else if(/otp|password|share/.test(s))a="Never share your OTP, password, UPI PIN or card details with anyone. Genuine support staff should not ask you to disclose them.";else if(/scam|fraud|cheat|被骗/.test(s))a="If you suspect financial cyber fraud, contact your bank immediately and call India's cyber fraud helpline 1930. Use the official portal cybercrime.gov.in to report it.";else if(/budget|save|saving/.test(s))a="Start by listing your monthly income and expenses. Set a realistic savings goal, save regularly and review your spending.";const b=document.createElement('div');b.className='bubble';b.textContent=a;log.appendChild(b);log.scrollTop=log.scrollHeight;input.value='';}
+document.getElementById('chatInput').addEventListener('keydown',e=>{if(e.key==='Enter')sendChat()});
+function checkQuiz(){let score=0,answered=0;for(let i=1;i<=4;i++){let v=document.querySelector('input[name=q'+i+']:checked');if(v){answered++;score+=Number(v.value)}}let r=document.getElementById('quizResult');r.hidden=false;r.textContent=answered<4?`You answered ${answered} of 4 questions. Please complete all questions to see your score.`:`Your score: ${score}/4. ${score===4?'Excellent! You know the basics of digital financial safety.':'Good effort! Review the safety tips and try again.'}`;}
+function calculateSavings(){let inc=Number(document.getElementById('income').value),exp=Number(document.getElementById('expenses').value),r=document.getElementById('savingResult');r.hidden=false;if(!document.getElementById('income').value||!document.getElementById('expenses').value||inc<0||exp<0){r.textContent='Please enter valid amounts.';return;}let n=inc-exp;r.textContent=n>=0?`Estimated amount left: ₹${n.toLocaleString('en-IN')}. Consider setting aside a realistic part of it as savings.`:`Your expenses are ₹${Math.abs(n).toLocaleString('en-IN')} more than your income. Review your budget and essential spending.`;}
+</script>
+</body></html>
